@@ -1,0 +1,39 @@
+[
+  {
+    "name": "supported: a rewording of the policy",
+    "answer": "You can return items within thirty days of purchase with the original receipt.",
+    "expected": ["SUPPORTED"]
+  },
+  {
+    "name": "not supported: a programme the policy never mentions",
+    "answer": "Loyalty members earn double points on every birthday.",
+    "expected": ["UNSUPPORTED"]
+  },
+  {
+    "name": "in between: a true sentence with an invented detail added",
+    "answer": "Refunds go to the original payment method within 5 business days, with a confirmation text message.",
+    "expected": ["PARTIAL"]
+  },
+  {
+    "name": "contradicts: wrong number, then wrong yes/no",
+    "answer": "You can return items within 60 days of purchase. Gift cards can be returned.",
+    "expected": ["CONTRADICTED", "CONTRADICTED"]
+  },
+  {
+    "name": "off topic: nothing to do with the policy",
+    "answer": "Paris is the capital of France.",
+    "expected": ["UNSUPPORTED"]
+  },
+  {
+    "name": "mixed answer: good, bad and a greeting that is not a claim",
+    "answer": "Thanks for reaching out! Shipping is free on orders over $50, and we ship to Mexico.",
+    "expected": ["SUPPORTED", "PARTIAL"]
+  },
+  {
+    "name": "left out: true as far as it goes, but the receipt is missing",
+    "answer": "You can return items within 30 days of purchase.",
+    "expected": ["SUPPORTED"],
+    "required": ["Return within 30 days", "Original receipt"],
+    "missing": ["Original receipt"]
+  }
+]
